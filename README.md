@@ -41,7 +41,7 @@ and [analysis commands](docs/reproducibility.md) for other entry points.
   configurations for inter-nodule radiomics and fixed ImageNet convolutional-network
   features. Risk-group plots in these notebooks use the training-set median cutoff.
 - `current_analysis/`: current max-H2 selection, score fusion and evaluation.
-- `config/`: aggregate locked parameters and reference extraction settings.
+- `config/`: aggregate locked parameters.
 - `docs/`: input definitions and commands.
 - `tests/`: synthetic-data checks.
 

@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.0.2 (2026-12-18)
+
+Documentation clean-up; no change to analysis code, model parameters or reported results.
+
+- Removed `config/pyradiomics_extraction.yaml`, which was not referenced by the analysis code, and updated the README description of `config/`.
+
 ## v2.0.1 (2026-10-23)
 
 Documentation and notebook clean-up; no change to analysis code, model parameters or reported results.
